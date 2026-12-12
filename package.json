@@ -23,7 +23,7 @@
     "react-xml-viewer": "^3.0.1",
     "sass": "^1.89.2",
     "use-prefers-color-scheme": "^2.0.0",
-    "vite-tsconfig-paths": "^5.1.4"
+    "vite-tsconfig-paths": "^6.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
